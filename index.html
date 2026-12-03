@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emanuel Daniels | IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Emanuel<span>.IT</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="about" class="hero">
+    <div class="container hero-content">
+      <p class="badge">IT Specialist &amp; Systems Enthusiast</p>
+      <h1>Hi, I'm Emanuel Daniels.</h1>
+      <p class="subtitle">
+        I build reliable infrastructure, automate workflows, and solve complex technical problems. Welcome to my IT portfolio.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Networking &amp; Security</h3>
+          <p>TCP/IP, DNS, DHCP, VPN configuration, firewall rules, and basic vulnerability auditing.</p>
+        </div>
+        <div class="card">
+          <h3>Systems Administration</h3>
+          <p>Windows Server, Linux (Ubuntu/CentOS), Active Directory, virtualization, and cloud fundamentals.</p>
+        </div>
+        <div class="card">
+          <h3>Scripting &amp; Web</h3>
+          <p>PowerShell, Bash, Python automation, along with HTML, CSS, JavaScript, and Git version control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured IT Projects</h2>
+      <div class="grid-3">
+        <div class="card project-card">
+          <span class="tag">Infrastructure</span>
+          <h3>Home Lab &amp; Virtual Network</h3>
+          <p>Configured a multi-VM environment running Active Directory, DNS, and automated backup scripts.</p>
+        </div>
+        <div class="card project-card">
+          <span class="tag">Automation</span>
+          <h3>System Health Monitor</h3>
+          <p>Built a script to track CPU, memory, and disk usage across endpoints with automated email alerts.</p>
+        </div>
+        <div class="card project-card">
+          <span class="tag">Web / Docs</span>
+          <h3>IT Knowledge Base</h3>
+          <p>Created a searchable troubleshooting guide for common Tier 1 &amp; Tier 2 support tickets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-alt">
+    <div class="container contact-box">
+      <h2 class="section-title">Contact Me</h2>
+      <p>Interested in collaborating or have an opportunity? Send a message below.</p>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Emanuel Daniels. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
